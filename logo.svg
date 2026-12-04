@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Corazón: índice cardiotorácico">
+  <rect width="512" height="512" rx="104" fill="#141414"/>
+  <!-- pulmones (colores de la app) -->
+  <path d="M236 104 C188 108 132 168 116 260 C104 332 114 380 152 388 C190 394 226 384 238 376 Z"
+        fill="none" stroke="#4fa3b8" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M276 104 C324 108 380 168 396 260 C408 332 398 380 360 388 C322 394 286 384 274 376 Z"
+        fill="none" stroke="#4fa3b8" stroke-width="16" stroke-linejoin="round"/>
+  <!-- corazón: más hacia la izquierda del paciente, como en una placa PA -->
+  <path d="M222 250 C250 226 312 232 344 268 C372 300 362 352 318 366 C278 380 226 370 212 342 C200 318 204 270 222 250 Z"
+        fill="#d98e2b"/>
+  <!-- línea media -->
+  <line x1="256" y1="76" x2="256" y2="396" stroke="#ececec" stroke-width="6" stroke-dasharray="14 12"/>
+  <!-- ancho del corazón (ámbar) sobre diámetro del tórax (blanco): el cociente es el ICT -->
+  <g stroke="#d98e2b" stroke-width="10" stroke-linecap="round">
+    <line x1="204" y1="420" x2="364" y2="420"/>
+    <line x1="204" y1="406" x2="204" y2="434"/>
+    <line x1="364" y1="406" x2="364" y2="434"/>
+  </g>
+  <g stroke="#ececec" stroke-width="10" stroke-linecap="round">
+    <line x1="112" y1="460" x2="400" y2="460"/>
+    <line x1="112" y1="446" x2="112" y2="474"/>
+    <line x1="400" y1="446" x2="400" y2="474"/>
+  </g>
+</svg>
