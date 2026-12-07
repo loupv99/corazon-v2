@@ -38,8 +38,8 @@ Built on my MIA-203 course project (UNI FIIS); the U-Net code comes from a cours
 ([open in Colab](https://colab.research.google.com/github/loupv99/corazon-v2/blob/main/notebooks/04_reproduce_evaluation.ipynb)).
 It recomputes the agreement table for all 9 U-Net runs from the per-image files in `results/kaggle-v2/runs/*/ict_scr.csv`,
 checks it against the committed table, and adds bootstrap 95% CIs (2 000 resamples, seed 0), the out-of-sample grey-zone
-check and the per-1 000 counts below. Only `numpy`, `pandas` and `matplotlib` are needed. Full retraining: notebooks 01 and 02 (Kaggle GPU); weights for all 15 runs
-with SHA256 sums are in the release `v1.0-pesos`.
+check and the per-1 000 counts below. Only `numpy`, `pandas` and `matplotlib` are needed. Full retraining: notebooks 01 and 02 (Kaggle GPU); PyTorch weights for all 15 runs
+(with SHA256 sums) are available on request. The app's U-Net is in the repo as ONNX (`app/modelo/unet.onnx`).
 
 ### The grey zone: uncertainty shown where the decision is made
 
@@ -121,7 +121,7 @@ Proyecto final de MIA-203 Redes Neuronales y Aprendizaje Profundo (UNI FIIS, 202
 
 **App en línea:** https://loupv99.github.io/corazon-v2/ (rama `gh-pages`; la imagen no sale del dispositivo).
 
-**Pesos de PyTorch:** https://github.com/loupv99/corazon-v2/releases/tag/v1.0-pesos. Son las 15 corridas del
+**Pesos de PyTorch:** disponibles a pedido (abrir un issue en este repo). Son las 15 corridas del
 proyecto (U-Net E1a, E1b y E1c; ResNet-50 E2 y E4; semillas 0, 1 y 2) con `SHA256SUMS.txt`. Los mejores modelos son la
 U-Net `E1b_debil_rca07_s1.pt` (Dice de validación 0,9596; la de la app) y la ResNet-50 `E2_resnet_paap_s0.pt` (la de la
 figura de Grad-CAM). Cada archivo trae `model` (state_dict), `args` y `epoch`:
@@ -140,7 +140,7 @@ débiles (CheXmask) y doradas (SCR), y se mide la robustez a la proyección AP y
 **Resultados:** día 1 en Kaggle ([results/kaggle-v1/](results/kaggle-v1/LEEME.md)); día 2 (notebook 02,
 [results/kaggle-v2/](results/kaggle-v2/LEEME.md)): E1–E4 con 3 semillas. E5 (fotos con celular): 300 fotos de 100
 placas con 2 celulares ([results/e5/](results/e5/LEEME.md)). E6 ([results/e6/](results/e6/LEEME.md)) y app web
-([app/](app/LEEME.md)). Pesos publicados en el Release; evaluación reproducible en el notebook 04.
+([app/](app/LEEME.md)). Pesos de PyTorch a pedido; evaluación reproducible en el notebook 04.
 
 ## Estructura
 
